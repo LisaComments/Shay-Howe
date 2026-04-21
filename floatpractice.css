@@ -1,0 +1,9 @@
+section {
+    float: left;
+}
+
+aside {
+    float: right;
+}
+/* here we want the section and aside to sit side by
+side as if we were showing two columns */
